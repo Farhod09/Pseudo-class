@@ -1,0 +1,251 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+header {
+  margin-top: 46px;
+  display: flex;
+  flex-direction: column;
+  gap: 91px;
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &__menu {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      a {
+        font-family: Mulish;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #1f1534;
+        transition: 0.4s ease-in;
+      }
+      a:hover {
+        font-weight: 700;
+      }
+    }
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &__text {
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+      width: 420px;
+      h1 {
+        font-family: Mulish;
+        font-weight: 700;
+        font-size: 45px;
+        line-height: 56px;
+        letter-spacing: 0%;
+      }
+      p {
+        font-family: Mulish;
+        font-weight: 300;
+        font-size: 19px;
+        line-height: 32px;
+        letter-spacing: 0%;
+        color: #7d7987;
+      }
+      img {
+        width: 55px;
+        height: 55px;
+        top: 275px;
+        left: 160px;
+      }
+    }
+  }
+}
+
+.services {
+  margin-top: 91px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 37px;
+  h1 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 35px;
+    line-height: 56px;
+    letter-spacing: 0%;
+  }
+  span {
+    margin-top: 23px;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #7d7987;
+    width: 950px;
+  }
+  &__cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  &__card {
+    width: 380px;
+    padding: 68px 59px 29px 38px;
+    background: #e7e7e7;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+    transition: 0.4s ease-out;
+    cursor: pointer;
+    img {
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: Mulish;
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 56px;
+      letter-spacing: 0%;
+    }
+    p {
+      font-family: Mulish;
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 28px;
+      letter-spacing: 0%;
+      color: #7d7987;
+    }
+  }
+  &__card:hover {
+    background-color: #5a98f2;
+    box-shadow: 10px 40px 50px 0px #e5e9f666;
+    h1 {
+      color: white;
+    }
+    p {
+      color: white;
+    }
+  }
+}
+
+.info {
+  margin-top: 77px;
+  display: flex;
+  flex-direction: column;
+  gap: 75px;
+  align-items: center;
+  h1 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    text-align: center;
+  }
+  &__body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  &__text {
+    width: 435px;
+    display: flex;
+    flex-direction: column;
+    gap: 41px;
+    align-items: start;
+    h1 {
+      font-family: Mulish;
+      font-weight: 700;
+      font-size: 36px;
+      line-height: 56px;
+      letter-spacing: 0%;
+      text-align: start;
+    }
+    p {
+      margin-top: 21px;
+      font-family: Mulish;
+      font-weight: 300;
+      font-size: 18px;
+      line-height: 30px;
+      letter-spacing: 0%;
+      color: #7d7987;
+    }
+  }
+}
+
+.article {
+  display: flex;
+  flex-direction: column;
+  gap: 110px;
+  margin-top: 152px;
+  h1 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    text-align: center;
+  }
+  &__cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  &__card{
+    
+  }
+}
+
+.btn {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 17px 51px;
+  width: 223px;
+  background: none;
+  cursor: pointer;
+  border: 1.4px solid #458ff6;
+  color: #458ff6;
+  border-radius: 55px;
+  transition: 0.4s ease-in;
+}
+
+.btn:hover {
+  color: #ffffff;
+  background-color: #458ff6;
+}
+
+.btn:active {
+  transform: scale(0.9);
+}

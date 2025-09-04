@@ -1,0 +1,247 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+header {
+  margin-top: 46px;
+  display: flex;
+  flex-direction: column;
+  gap: 91px;
+}
+header .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .navbar__menu {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+header .navbar__menu a {
+  font-family: Mulish;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #1f1534;
+  transition: 0.4s ease-in;
+}
+header .navbar__menu a:hover {
+  font-weight: 700;
+}
+header .header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .header__text {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  width: 420px;
+}
+header .header__text h1 {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 56px;
+  letter-spacing: 0%;
+}
+header .header__text p {
+  font-family: Mulish;
+  font-weight: 300;
+  font-size: 19px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  color: #7d7987;
+}
+header .header__text img {
+  width: 55px;
+  height: 55px;
+  top: 275px;
+  left: 160px;
+}
+
+.services {
+  margin-top: 91px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 37px;
+}
+.services h1 {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 56px;
+  letter-spacing: 0%;
+}
+.services span {
+  margin-top: 23px;
+  font-family: Mulish;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #7d7987;
+  width: 950px;
+}
+.services__cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.services__card {
+  width: 380px;
+  padding: 68px 59px 29px 38px;
+  background: #e7e7e7;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+  transition: 0.4s ease-out;
+  cursor: pointer;
+}
+.services__card img {
+  margin-bottom: 20px;
+}
+.services__card h1 {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 56px;
+  letter-spacing: 0%;
+}
+.services__card p {
+  font-family: Mulish;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  color: #7d7987;
+}
+.services__card:hover {
+  background-color: #5a98f2;
+  box-shadow: 10px 40px 50px 0px rgba(229, 233, 246, 0.4);
+}
+.services__card:hover h1 {
+  color: white;
+}
+.services__card:hover p {
+  color: white;
+}
+
+.info {
+  margin-top: 77px;
+  display: flex;
+  flex-direction: column;
+  gap: 75px;
+  align-items: center;
+}
+.info h1 {
+  font-family: Mulish;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.info__body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.info__text {
+  width: 435px;
+  display: flex;
+  flex-direction: column;
+  gap: 41px;
+  align-items: start;
+}
+.info__text h1 {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 56px;
+  letter-spacing: 0%;
+  text-align: start;
+}
+.info__text p {
+  margin-top: 21px;
+  font-family: Mulish;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  color: #7d7987;
+}
+
+.article {
+  display: flex;
+  flex-direction: column;
+  gap: 110px;
+  margin-top: 152px;
+}
+.article h1 {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 56px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.article__cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.btn {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 17px 51px;
+  width: 223px;
+  background: none;
+  cursor: pointer;
+  border: 1.4px solid #458ff6;
+  color: #458ff6;
+  border-radius: 55px;
+  transition: 0.4s ease-in;
+}
+
+.btn:hover {
+  color: #ffffff;
+  background-color: #458ff6;
+}
+
+.btn:active {
+  transform: scale(0.9);
+}/*# sourceMappingURL=style.css.map */
